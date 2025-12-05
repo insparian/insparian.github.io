@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>What I do on Insparian</title>
+    <link>//localhost:1313/services/</link>
+    <description>Recent content in What I do on Insparian</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 13 Jun 2025 15:15:26 +1000</lastBuildDate>
+    <atom:link href="//localhost:1313/services/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Clinical Strategy &amp; Workflow Design</title>
+      <link>//localhost:1313/services/1strategy/</link>
+      <pubDate>Fri, 13 Jun 2025 12:33:46 +1000</pubDate>
+      <guid>//localhost:1313/services/1strategy/</guid>
+      <description>&lt;p&gt;Understanding where AI can meaningfully reduce uncertainty, workload, or delay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Patient-Centered AI Architecture</title>
+      <link>//localhost:1313/services/2architecture/</link>
+      <pubDate>Fri, 13 Jun 2025 15:14:39 +1000</pubDate>
+      <guid>//localhost:1313/services/2architecture/</guid>
+      <description>&lt;p&gt;Translating clinical reasoning into system behaviour and workflow logic.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evidence &amp; Validation Pathways</title>
+      <link>//localhost:1313/services/3evidence/</link>
+      <pubDate>Fri, 13 Jun 2025 15:15:26 +1000</pubDate>
+      <guid>//localhost:1313/services/3evidence/</guid>
+      <description>&lt;p&gt;Designing evaluation strategies that measure diagnostic impact and patient outcomes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Narrative &amp; Positioning</title>
+      <link>//localhost:1313/services/4position/</link>
+      <pubDate>Wed, 28 Nov 2018 15:15:34 +1000</pubDate>
+      <guid>//localhost:1313/services/4position/</guid>
+      <description>&lt;p&gt;Crafting the strategic story that connects technology to real-world clinical value.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

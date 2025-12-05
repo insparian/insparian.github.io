@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Flagship Works on Insparian</title>
+    <link>//localhost:1313/work/</link>
+    <description>Recent content in Flagship Works on Insparian</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 20 Dec 2018 13:44:30 +1000</lastBuildDate>
+    <atom:link href="//localhost:1313/work/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>False Intelligence</title>
+      <link>//localhost:1313/work/manifesto/</link>
+      <pubDate>Thu, 20 Dec 2018 13:44:30 +1000</pubDate>
+      <guid>//localhost:1313/work/manifesto/</guid>
+      <description>&lt;p&gt;A four-part manifesto challenging the assumptions that dominate today’s medical AI landscape.&lt;/p&gt;&#xA;&lt;p&gt;It critiques automation-first logic, benchmark-driven development, and the misalignment between AI metrics and real patient value.&lt;/p&gt;&#xA;&lt;p&gt;Each chapter builds toward a new vision:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Why current AI often fails in practice&lt;/li&gt;&#xA;&lt;li&gt;How reasoning—not automation—is the true frontier&lt;/li&gt;&#xA;&lt;li&gt;Why clarity and workflow fit matter more than raw performance&lt;/li&gt;&#xA;&lt;li&gt;How patient-centered design reframes the entire field&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Purpose:&lt;/strong&gt; Reset the philosophical foundation on which medical AI is built.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Patient-Centered AI Playbook</title>
+      <link>//localhost:1313/work/playbook/</link>
+      <pubDate>Thu, 20 Dec 2018 13:44:30 +1000</pubDate>
+      <guid>//localhost:1313/work/playbook/</guid>
+      <description>&lt;p&gt;A method for designing AI around human reasoning and clinical decision-making.&lt;/p&gt;&#xA;&lt;p&gt;A complete framework for designing medical AI that aligns with clinical reasoning, patient outcomes, and real-world workflow patterns.&lt;/p&gt;&#xA;&lt;p&gt;This Playbook introduces:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;the 10 principles of patient-centered AI&lt;/li&gt;&#xA;&lt;li&gt;the conceptual &amp;amp; operational model&lt;/li&gt;&#xA;&lt;li&gt;key patient-centered KPIs&lt;/li&gt;&#xA;&lt;li&gt;an implementation pathway from idea → workflow → validation&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Purpose:&lt;/strong&gt; Provide AI teams, clinicians, and product leaders with a rigorous method for building systems that clinicians trust and adopt.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Reasoning Whitepaper</title>
+      <link>//localhost:1313/work/whitepaper/</link>
+      <pubDate>Thu, 20 Dec 2018 13:44:30 +1000</pubDate>
+      <guid>//localhost:1313/work/whitepaper/</guid>
+      <description>&lt;p&gt;A real-world application of the Patient-Centered AI method.&lt;/p&gt;&#xA;&lt;p&gt;This whitepaper demonstrates how AI can meaningfully improve lung nodule characterization, reduce unnecessary follow-ups, and support earlier detection.&lt;/p&gt;&#xA;&lt;p&gt;It includes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;clinical context and unmet need&lt;/li&gt;&#xA;&lt;li&gt;reasoning-aligned system architecture&lt;/li&gt;&#xA;&lt;li&gt;validation insights and real-world performance&lt;/li&gt;&#xA;&lt;li&gt;implications for screening pathways and workflow&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Purpose:&lt;/strong&gt; Show how patient-centered AI performs when tested against real diagnostic challenges.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;#&#34;&gt;Read the Whitepaper →&lt;/a&gt;&lt;em&gt;(coming soon)&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>More Works</title>
+      <link>//localhost:1313/work/more/</link>
+      <pubDate>Thu, 20 Dec 2018 13:44:30 +1000</pubDate>
+      <guid>//localhost:1313/work/more/</guid>
+      <description>&lt;p&gt;&lt;em&gt;(Coming Soon)&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
